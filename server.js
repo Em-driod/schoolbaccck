@@ -29,7 +29,7 @@ const OtpSchema = new mongoose.Schema({
     createdAt: {
         type: Date,
         default: Date.now,
-        expires: '5m', // OTPs expire after 5 minutes
+        // Removed auto-expiry so OTPs persist in database
     }
 });
 
